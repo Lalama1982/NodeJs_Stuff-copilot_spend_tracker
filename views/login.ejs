@@ -1,0 +1,16 @@
+<% layout('layout', { title: 'Login', user: user }) %>
+
+<section class="card">
+  <h2>Sign in</h2>
+  <form method="POST" action="/login" class="form">
+    <label>Username
+      <input type="text" name="username" required>
+    </label>
+    <label>Password
+      <input type="password" name="password" required>
+    </label>
+    <button type="submit" class="btn">Sign in</button>
+  </form>
+  <div class="or">OR</div>
+  <a href="/auth/github" class="btn github">Sign in with GitHub</a>
+</section>

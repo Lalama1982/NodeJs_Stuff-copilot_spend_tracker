@@ -1,0 +1,17 @@
+<% layout('layout', { title: 'Dashboard', user: user }) %>
+
+<section class="card">
+  <h2>Your Expenses</h2>
+  <form id="add-expense" method="POST" action="/expenses" class="form-inline">
+    <input name="amount" type="number" step="0.01" placeholder="Amount" required>
+    <input name="category" placeholder="Category">
+    <input name="spent_on" type="date">
+    <input name="note" placeholder="Note">
+    <button class="btn" type="submit">Add</button>
+  </form>
+
+  <div id="expenses-list"></div>
+  <noscript>
+    <p>Enable JavaScript for a better experience. The list will still show after submission.</p>
+  </noscript>
+</section>

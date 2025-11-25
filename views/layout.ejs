@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title><%= title || 'Spend Tracker' %></title>
+    <link rel="stylesheet" href="/css/style.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container">
+        <h1 class="brand">Spend Tracker</h1>
+        <% if (user) { %>
+          <div class="nav">
+            <span class="user">Logged in: <%= user.display_name || user.username %></span>
+            <a href="/logout" class="btn small">Logout</a>
+          </div>
+        <% } else { %>
+          <a href="/login" class="btn small">Login</a>
+        <% } %>
+      </div>
+    </header>
+    <main class="container">
+      <%- body %>
+    </main>
+    <script src="/js/app.js"></script>
+  </body>
+</html>
