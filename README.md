@@ -2,6 +2,14 @@
 
 Simple mobile-friendly daily spending tracker built with Express, EJS, and PostgreSQL. Includes GitHub OAuth and a local admin override login.
 
+**Prompts used to create the project**
+1) create a mobile-friendly web app in using NodeJS, Postgres to record daily spending, with OAuth authentication with GitHub and a overriding username & password
+2) save the project to "E:\codeWork\NodeJS_Stuff\copilot-spend-tracker" folder
+3) generate a markup file for this project with implementation & deployment instructions
+4) initialize a git repo with user.name = "Lalama1982" & user.email = "lalamaesp@gmail.
+    com"
+5) add the remote origin "https://github.com/Lalama1982/NodeJs_Stuff-copilot_spend_tracker.git" & push
+
 **Quick Overview**
 - **Repo root:** `.`
 - **Main server:** `server.js`
